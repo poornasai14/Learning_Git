@@ -1,2 +1,2 @@
 # Learning_Git
-i am This is to learn git 
+This is to learn git 
